@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="bento-card header-card">
+            <h1>To Do List</h1>
+            <p class="subtitle">Ayoo atur harimu dengan lebih baik!</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+            <div class="bento-card stat-card">
+                <div class="stat-number" id="totalTasks">0</div>
+                <div class="stat-label">Total Tugas</div>
+            </div>
+            <div class="bento-card stat-card">
+                <div class="stat-number" id="completedTasks">0</div>
+                <div class="stat-label">Selesai</div>
+            </div>
+            <div class="bento-card stat-card">
+                <div class="stat-number" id="activeTasks">0</div>
+                <div class="stat-label">Aktif</div>
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="bento-card input-card">
+            <div class="input-form">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Tulis tugas baru..." 
+                    autocomplete="off"
+                >
+                <input 
+                    type="date" 
+                    id="taskDate" 
+                    class="date-input"
+                >
+                <button class="btn-add" id="addTaskBtn">
+                    <span>Tambah</span>
+                    <span class="icon">+</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Filter -->
+        <div class="bento-card filter-card">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="aktif">Aktif</button>
+            <button class="filter-btn" data-filter="selesai">Selesai</button>
+        </div>
+
+        <!-- Tasks -->
+        <div class="bento-card tasks-card">
+            <div id="tasksList" class="tasks-list"></div>
+            <div id="emptyState" class="empty-state show">
+                <div class="empty-icon">📝</div>
+                <p>Belum ada tugas nih!</p>
+                <p class="empty-subtitle">Yuk tambah tugas pertamamu</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
